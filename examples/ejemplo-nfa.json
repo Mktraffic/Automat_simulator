@@ -1,0 +1,78 @@
+{
+  "states": {
+    "q0": {
+      "id": "q0",
+      "label": "q0",
+      "x": 100,
+      "y": 200,
+      "isInitial": true,
+      "isFinal": false
+    },
+    "q1": {
+      "id": "q1",
+      "label": "q1",
+      "x": 250,
+      "y": 150,
+      "isInitial": false,
+      "isFinal": false
+    },
+    "q2": {
+      "id": "q2",
+      "label": "q2",
+      "x": 250,
+      "y": 250,
+      "isInitial": false,
+      "isFinal": false
+    },
+    "q3": {
+      "id": "q3",
+      "label": "q3",
+      "x": 400,
+      "y": 200,
+      "isInitial": false,
+      "isFinal": true
+    }
+  },
+  "transitions": {
+    "t1": {
+      "id": "t1",
+      "from": "q0",
+      "to": "q1",
+      "symbol": "a"
+    },
+    "t2": {
+      "id": "t2",
+      "from": "q0",
+      "to": "q2",
+      "symbol": "b"
+    },
+    "t3": {
+      "id": "t3",
+      "from": "q1",
+      "to": "q3",
+      "symbol": "ε"
+    },
+    "t4": {
+      "id": "t4",
+      "from": "q2",
+      "to": "q3",
+      "symbol": "ε"
+    },
+    "t5": {
+      "id": "t5",
+      "from": "q1",
+      "to": "q1",
+      "symbol": "a"
+    },
+    "t6": {
+      "id": "t6",
+      "from": "q2",
+      "to": "q2",
+      "symbol": "b"
+    }
+  },
+  "alphabet": ["a", "b", "ε"],
+  "initialState": "q0",
+  "acceptingStates": ["q3"],
+  "type": "NFA"
+}

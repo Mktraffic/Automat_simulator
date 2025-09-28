@@ -1,0 +1,82 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Inter', system-ui, Avenir, Helvetica, Arial, sans-serif;
+  }
+  
+  body {
+    margin: 0;
+    min-height: 100vh;
+    @apply bg-gray-50;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-primary-600 hover:bg-primary-700 text-white font-medium py-2 px-4 rounded-lg transition-colors duration-200 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+  
+  .btn-secondary {
+    @apply bg-gray-200 hover:bg-gray-300 text-gray-700 font-medium py-2 px-4 rounded-lg transition-colors duration-200 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+  
+  .btn-danger {
+    @apply bg-red-600 hover:bg-red-700 text-white font-medium py-2 px-4 rounded-lg transition-colors duration-200 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+  
+  .input-field {
+    @apply w-full px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-500 focus:border-transparent;
+  }
+  
+  .state-node {
+    @apply cursor-pointer transition-all duration-200;
+  }
+  
+  .state-node:hover {
+    @apply drop-shadow-lg;
+  }
+  
+  .state-initial {
+    @apply stroke-green-500 stroke-2;
+  }
+  
+  .state-final {
+    @apply stroke-red-500 stroke-2;
+  }
+  
+  .state-current {
+    @apply fill-primary-200 stroke-primary-600 stroke-2 animate-pulse;
+  }
+
+  .toolbar-button {
+    @apply flex items-center justify-center w-10 h-10 rounded-lg transition-colors duration-200 border-2 border-transparent;
+  }
+
+  .toolbar-button:hover {
+    @apply bg-gray-100;
+  }
+
+  .toolbar-button.active {
+    @apply bg-primary-100 border-primary-500 text-primary-700;
+  }
+
+  /* Dropdown menu styles */
+  .dropdown {
+    @apply relative;
+  }
+  
+  .dropdown-menu {
+    @apply absolute right-0 top-full mt-1 bg-white border border-gray-200 rounded-lg shadow-lg opacity-0 invisible transform translate-y-1 transition-all duration-200 z-50;
+  }
+  
+  .dropdown:hover .dropdown-menu {
+    @apply opacity-100 visible transform translate-y-0;
+  }
+}

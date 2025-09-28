@@ -1,0 +1,70 @@
+{
+  "states": {
+    "q0": {
+      "id": "q0",
+      "label": "q0",
+      "x": 150,
+      "y": 200,
+      "isInitial": true,
+      "isFinal": false
+    },
+    "q1": {
+      "id": "q1",
+      "label": "q1",
+      "x": 300,
+      "y": 150,
+      "isInitial": false,
+      "isFinal": false
+    },
+    "q2": {
+      "id": "q2",
+      "label": "q2",
+      "x": 450,
+      "y": 200,
+      "isInitial": false,
+      "isFinal": true
+    }
+  },
+  "transitions": {
+    "t1": {
+      "id": "t1",
+      "from": "q0",
+      "to": "q1",
+      "symbol": "0"
+    },
+    "t2": {
+      "id": "t2",
+      "from": "q0",
+      "to": "q0",
+      "symbol": "1"
+    },
+    "t3": {
+      "id": "t3",
+      "from": "q1",
+      "to": "q2",
+      "symbol": "1"
+    },
+    "t4": {
+      "id": "t4",
+      "from": "q1",
+      "to": "q0",
+      "symbol": "0"
+    },
+    "t5": {
+      "id": "t5",
+      "from": "q2",
+      "to": "q2",
+      "symbol": "0"
+    },
+    "t6": {
+      "id": "t6",
+      "from": "q2",
+      "to": "q0",
+      "symbol": "1"
+    }
+  },
+  "alphabet": ["0", "1"],
+  "initialState": "q0",
+  "acceptingStates": ["q2"],
+  "type": "DFA"
+}
